@@ -1,0 +1,43 @@
+img { 
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    max-width: 600px;
+    border: solid;
+
+}
+
+body {
+    text-align: center;
+    border: solid lightslategray;
+    background-color: rgb(176, 153, 134);
+    color: white;
+
+}
+
+.contact{
+    color: rgb(105, 59, 59);
+    text-align: left;
+}
+
+#resume {
+    color: rgb(105, 59, 59);
+}
+
+#about-me {
+    color: white;
+    text-decoration: none;
+}
+
+span 
+{
+    color: black;
+}
+
+footer {
+    text-align: left;
+}
+
+p {
+    padding: 10px;
+}
